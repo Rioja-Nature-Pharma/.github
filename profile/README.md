@@ -1,5 +1,16 @@
 # Rioja Nature Pharma — Organización GitHub
 
+<div align="center">
+  <a href="https://www.riojanaturepharma.com" target="_blank">
+    <img src="https://www.riojanaturepharma.com/assets/img/logo-big.png" alt="Rioja Nature Pharma Logo" width="400"/>
+  </a>
+  
+  [![Build Status](https://img.shields.io/badge/Build-Passing-green)](https://github.com/rioja-nature-pharma)
+  [![Java](https://img.shields.io/badge/Java-17+-orange)](https://openjdk.org/)
+  [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.0+-green)](https://spring.io/projects/spring-boot)
+  [![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
+</div>
+
 **Rioja Nature Pharma S.L.**  
 Repositorios oficiales y estándares para el equipo de desarrollo.
 
@@ -10,6 +21,13 @@ Repositorios oficiales y estándares para el equipo de desarrollo.
 Rioja Nature Pharma desarrolla soluciones de software y herramientas de soporte para procesos farmacéuticos e industriales. Esta organización centraliza los repositorios del equipo de desarrollo, plantillas, infraestructuras y proyectos relacionados con integración IoT, backends empresariales, frontends y automatización de despliegues.
 
 ---
+
+## Arquitectura del sistema
+
+<div align="center">
+  <img src="./docs/images/arquitectura-general.png" alt="Arquitectura General del Sistema" width="80%"/>
+  <p><em>Diagrama de arquitectura general de los servicios RNP</em></p>
+</div>
 
 ## Repositorios destacados
 
@@ -70,12 +88,21 @@ Estructura recomendada:
 README.md
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
+/assets/              # Logos, iconos, imágenes del README
+  ├── logo-rnp.png
+  ├── logo-rnp.svg
+  └── favicon.ico
 /backend/              # Servicios Java Spring Boot, etc.
                       # p. ej. cremerproduction como BD estándar en proyectos industriales
 /frontend/            # Aplicaciones React + Vite
 /iot/                 # Código de integración Raspberry Pi / WebSockets
 /infrastructure/      # docker-compose, k8s manifests, terraform
 /docs/                # Documentación técnica y diagramas
+  ├── images/         # Diagramas, capturas de pantalla, esquemas
+  │   ├── arquitectura-general.png
+  │   ├── flujo-datos.svg
+  │   └── dashboard-screenshots/
+  └── api/            # Documentación de APIs
 /.github/             # Plantillas, workflows, CODEOWNERS
 ```
 
